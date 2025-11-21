@@ -1,0 +1,32 @@
+{
+    "name": "hello-prisma",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "studio": "npx prisma studio --config ./prisma.config.ts",
+        "migrate": "npx prisma migrate dev --config ./prisma.config.ts",
+        "push": "npx prisma db push --config ./prisma.config.ts",
+        "generate": "npx prisma generate --config ./prisma.config.ts",
+        "seed": "tsx prisma/seed.ts"
+    },
+    "prisma": {
+        "seed": "tsx prisma/seed.ts"
+    },
+    "type": "module",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "prisma": "^7.0.0",
+        "tsx": "^4.20.6",
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "@prisma/adapter-pg": "^7.0.0",
+        "@prisma/client": "^7.0.0",
+        "dotenv": "^17.2.3"
+    }
+}
